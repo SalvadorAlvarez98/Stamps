@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Tienda de estampas personalizadas para ropa, con muestras, herramienta para quitar fondos y contacto directo."
+    />
+    <title>Estampas Studio | Impresiones para ropa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark">ES</span>
+        <span>Estampas Studio</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegacion principal">
+        <a href="#muestras">Muestras</a>
+        <a href="#pasos">Pasos</a>
+        <a href="#cotizador">Cotizador</a>
+        <a href="#editor">Quitar fondo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">Impresion textil personalizada</p>
+          <h1>Estampas listas para convertir tus prendas en piezas unicas.</h1>
+          <p>
+            Imprimimos tus disenos en remeras, hoodies, buzos, bolsas y prendas por pedido.
+            Trae tu imagen, la preparamos en PNG y la dejamos lista para estampar.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#editor">
+              <i data-lucide="wand-sparkles" aria-hidden="true"></i>
+              Preparar mi imagen
+            </a>
+            <a class="button secondary" href="#contacto">
+              <i data-lucide="send" aria-hidden="true"></i>
+              Pedir cotizacion
+            </a>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="Muestras de estampas en ropa">
+          <img src="assets/muestras-estampas.png" alt="Collage de prendas con estampas personalizadas" />
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="muestras">
+        <div class="section-heading">
+          <p class="eyebrow">Muestras</p>
+          <h2>Ideas para tu proxima prenda</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="sample-card">
+            <img src="assets/muestra-remera.png" alt="Remera negra con estampa colorida" />
+            <div>
+              <h3>Remeras</h3>
+              <p>Graficos grandes, disenos urbanos y piezas de coleccion.</p>
+            </div>
+          </article>
+          <article class="sample-card">
+            <img src="assets/muestra-hoodie.png" alt="Hoodie claro con estampa abstracta" />
+            <div>
+              <h3>Hoodies</h3>
+              <p>Frentes limpios, espalda completa o detalles chicos al pecho.</p>
+            </div>
+          </article>
+          <article class="sample-card">
+            <img src="assets/muestra-tote.png" alt="Bolsa tote con estampa botanica" />
+            <div>
+              <h3>Bolsas y extras</h3>
+              <p>Estampas para tote bags, buzos, uniformes y pedidos especiales.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section steps-section" id="pasos">
+        <div class="section-heading">
+          <p class="eyebrow">Como trabajamos</p>
+          <h2>Del diseno a la prenda en cuatro pasos</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <span>01</span>
+            <i data-lucide="image-up" aria-hidden="true"></i>
+            <h3>Envia tu diseno</h3>
+            <p>Sube la imagen, logo o idea que quieres imprimir.</p>
+          </article>
+          <article class="step-card">
+            <span>02</span>
+            <i data-lucide="eraser" aria-hidden="true"></i>
+            <h3>Preparamos el archivo</h3>
+            <p>Quitamos fondos y dejamos el arte listo en PNG.</p>
+          </article>
+          <article class="step-card">
+            <span>03</span>
+            <i data-lucide="shirt" aria-hidden="true"></i>
+            <h3>Elegimos prenda</h3>
+            <p>Definimos tipo, color, cantidad y tamano de estampa.</p>
+          </article>
+          <article class="step-card">
+            <span>04</span>
+            <i data-lucide="sparkles" aria-hidden="true"></i>
+            <h3>Imprimimos</h3>
+            <p>Producimos el pedido y coordinamos entrega o retiro.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section quote-section" id="cotizador">
+        <div class="section-heading">
+          <p class="eyebrow">Cotizador rapido</p>
+          <h2>Calcula un estimado para tu pedido</h2>
+        </div>
+        <div class="quote-shell">
+          <form class="quote-form" id="quoteForm">
+            <label>
+              Prenda
+              <select id="garmentSelect">
+                <option value="remera">Remera</option>
+                <option value="hoodie">Hoodie</option>
+                <option value="buzo">Buzo</option>
+                <option value="tote">Tote bag</option>
+              </select>
+            </label>
+            <label>
+              Tamano de estampa
+              <select id="printSizeSelect">
+                <option value="pequeno">Pequena</option>
+                <option value="mediano">Mediana</option>
+                <option value="grande">Grande</option>
+              </select>
+            </label>
+            <label>
+              Cantidad
+              <input id="quantityInput" type="number" min="1" max="200" value="1" />
+            </label>
+            <label>
+              Entrega
+              <select id="deliverySelect">
+                <option value="normal">Normal</option>
+                <option value="urgente">Urgente</option>
+              </select>
+            </label>
+          </form>
+          <aside class="quote-result" aria-live="polite">
+            <span>Estimado</span>
+            <strong id="quoteTotal">$0</strong>
+            <p id="quoteBreakdown">Selecciona las opciones del pedido.</p>
+            <a class="button primary full" id="quoteWhatsapp" target="_blank" rel="noreferrer">
+              <i data-lucide="message-circle" aria-hidden="true"></i>
+              Consultar por WhatsApp
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section editor-section" id="editor">
+        <div class="section-heading">
+          <p class="eyebrow">PNG transparente</p>
+          <h2>Sube tu imagen y quitale el fondo</h2>
+        </div>
+        <div class="editor-shell">
+          <div class="upload-panel">
+            <label class="drop-zone" for="imageInput">
+              <input id="imageInput" type="file" accept="image/png,image/jpeg,image/webp" />
+              <i data-lucide="upload-cloud" aria-hidden="true"></i>
+              <strong>Seleccionar imagen</strong>
+              <span>PNG, JPG o WebP</span>
+            </label>
+            <button class="button primary full" id="removeButton" type="button" disabled>
+              <i data-lucide="scissors" aria-hidden="true"></i>
+              Quitar fondo
+            </button>
+            <a class="button secondary full disabled" id="downloadButton" download="estampa-sin-fondo.png">
+              <i data-lucide="download" aria-hidden="true"></i>
+              Descargar PNG
+            </a>
+            <p class="tool-status" id="toolStatus">El archivo queda en tu navegador.</p>
+          </div>
+          <div class="preview-grid">
+            <figure class="preview-box">
+              <figcaption>Original</figcaption>
+              <div class="preview-canvas">
+                <img id="originalPreview" alt="" />
+                <span id="originalPlaceholder">Tu imagen aparecera aqui</span>
+              </div>
+            </figure>
+            <figure class="preview-box transparent-preview">
+              <figcaption>Resultado</figcaption>
+              <div class="preview-canvas">
+                <img id="resultPreview" alt="" />
+                <span id="resultPlaceholder">PNG transparente</span>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto">
+        <div class="contact-copy">
+          <p class="eyebrow">Contacto</p>
+          <h2>Contame que prenda queres estampar.</h2>
+          <p>
+            Enviame tu diseno, cantidad, talle/color de la prenda y fecha ideal de entrega.
+          </p>
+        </div>
+        <div class="contact-links" aria-label="Canales de contacto">
+          <a href="https://www.instagram.com/tu_tienda" target="_blank" rel="noreferrer">
+            <i data-lucide="instagram" aria-hidden="true"></i>
+            Instagram
+          </a>
+          <a href="https://wa.me/5491112345678" target="_blank" rel="noreferrer">
+            <i data-lucide="message-circle" aria-hidden="true"></i>
+            WhatsApp
+          </a>
+          <a href="mailto:hola@tutienda.com">
+            <i data-lucide="mail" aria-hidden="true"></i>
+            Correo
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Estampas Studio</span>
+      <span>Impresiones textiles personalizadas</span>
+    </footer>
+
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/5491112345678"
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Contactar por WhatsApp"
+    >
+      <i data-lucide="message-circle" aria-hidden="true"></i>
+      <span>WhatsApp</span>
+    </a>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
